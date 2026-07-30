@@ -1,0 +1,12 @@
+[
+  {
+    "id": "542686a4-27a4-465a-9941-8fff156596c3",
+    "type": "expense",
+    "category": "Food",
+    "amount": 450,
+    "description": "Dinner at a restaurant",
+    "date": "2026-07-05",
+    "createdAt": "2026-07-30T09:56:32.719Z",
+    "updatedAt": "2026-07-30T09:56:32.719Z"
+  }
+]

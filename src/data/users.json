@@ -1,0 +1,13 @@
+[
+  {
+    "id": "c67b0cdf-321e-45d4-99a7-b2f10effa9a0",
+    "name": "Asha Rao",
+    "email": "asha@example.com",
+    "passwordHash": "$2a$10$wottcBgw4kgkmCHIBSEOa.BjXcWB2YlTGKSpyQhD8s41XHPFBtoPe",
+    "preferences": {
+      "currency": "INR"
+    },
+    "createdAt": "2026-07-30T09:56:32.666Z",
+    "updatedAt": "2026-07-30T09:56:32.666Z"
+  }
+]
